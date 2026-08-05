@@ -1,0 +1,97 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+html,body{
+    height:100%;
+    width:100%;
+}
+.main{
+    margin:20px;
+    padding:20px;
+    
+    width:30%;
+    background:radial-gradient(blue,purple);
+    display:flex;
+    flex-direction:column;
+    border-radius:10px;
+    
+    
+}
+.f{
+    height:30%;
+    width:100%;
+    font-size:15px;
+    margin-bottom:5px;
+    border:1px solid black;
+    outline:none;
+    border-radius:3px;
+    color:black;
+    padding:3px;
+}
+button{
+    width:100%;
+    background:rgb(8, 209, 189);
+    font-weight:bold;
+    border-radius:3px;
+    font-size:20px;
+}
+.users{
+    height:100%;
+
+    display:flex;
+    flex-wrap:wrap;
+    margin-top:20px;
+    padding:20px;
+    gap:10px;
+    
+}
+.userCards{
+    height:50%;
+    width:20%;
+    background-color:gray;
+    border-radius:10px;
+    padding:5px;
+    
+
+}
+.imgBox{
+    
+    height:70%;
+    width:100%;
+    
+    object-fit:cover;
+    border-radius:5px;
+    padding:5px;
+    
+    
+}
+.imgBox img{
+    height:100%;
+    width:100%;
+    object-fit:cover;
+    border-radius:5px;
+}
+
+.details h2{
+    font-size:20px;
+}
+.actions button{
+    width:fit-content;
+    padding:5px;
+    border:1px solid black;
+    outline:none;
+    border-radius:5px;
+    font-size:bold;
+}
+.actions{
+    display:flex;
+    justify-content:space-between;
+}
+#delete{
+    background-color:red;
+}
+#edit{
+    background-color:lightgreen;
+}
